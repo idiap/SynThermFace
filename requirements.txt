@@ -1,0 +1,9 @@
+numpy
+pandas
+pillow
+h5py
+torch
+torchvision
+timm
+tensorboard
+accelerate
